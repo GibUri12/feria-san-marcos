@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feria de San Marcos · Aguascalientes</title>
+<meta name="description" content="Feria de San Marcos, Aguascalientes, México. Desde 1828: música, tradición, toros, ganadería y gastronomía. Abril – Mayo, entrada libre.">
+<meta property="og:title" content="Feria de San Marcos">
+<meta property="og:description" content="Casi un mes de música, tradición y sabor en Aguascalientes. Entrada libre.">
+<meta property="og:image" content="img/infografia.jpeg">
+<meta name="theme-color" content="#B0124F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 2h28v22l-4.7 6-4.6-6-4.7 6-4.6-6-4.7 6L2 24z' fill='%23E0306E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2A1630; --ink-2:#4A3550; --paper:#FFF6E8;
+  --magenta:#B0124F; --rosa:#E0306E; --naranja:#E8572A; --ambar:#F59E1B;
+  --turquesa:#1F8A8A; --morado:#7B3FA8; --azul:#2F6BC8;
+  --display:'Bricolage Grotesque', system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Nunito Sans',system-ui,sans-serif;overflow-x:hidden}
+img{max-width:100%}
+a{color:var(--magenta)}a:hover{color:#7A0B36}
+.wrap{max-width:1200px;margin:0 auto;padding-left:24px;padding-right:24px}
+h1,h2,h3{font-family:var(--display)}
+.kicker{margin:0 0 8px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:14px}
+.h2{margin:0 0 40px;font-weight:800;font-size:clamp(36px,5vw,52px);line-height:1}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:999px;font-weight:700;font-size:17px;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-solid{background:var(--magenta);color:var(--paper)}.btn-solid:hover{color:var(--paper)}
+.btn-line{border:2px solid var(--ink);color:var(--ink)}.btn-line:hover{color:var(--ink)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+
+/* papel picado */
+.picado{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:10px;padding:0 16px}
+.picado span{height:64px;clip-path:polygon(0 0,100% 0,100% 82%,85% 100%,70% 82%,50% 100%,30% 82%,15% 100%,0 82%);transform-origin:top;animation:ondea 3s ease-in-out infinite}
+.picado span:nth-child(6n+1){background:var(--rosa)}
+.picado span:nth-child(6n+2){background:var(--ambar);animation-delay:.3s}
+.picado span:nth-child(6n+3){background:var(--turquesa);animation-delay:.6s}
+.picado span:nth-child(6n+4){background:var(--morado);animation-delay:.9s}
+.picado span:nth-child(6n+5){background:var(--naranja);animation-delay:1.2s}
+.picado span:nth-child(6n+6){background:var(--azul);animation-delay:1.5s}
+@keyframes ondea{0%,100%{transform:rotate(0)}50%{transform:rotate(2deg) scaleY(.94)}}
+@media (prefers-reduced-motion:reduce){.picado span{animation:none}html{scroll-behavior:auto}}
+@media (max-width:600px){.picado span:nth-child(n+7){display:none}.picado{grid-template-columns:repeat(6,minmax(0,1fr))}}
+
+/* nav */
+nav{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:20px;padding-bottom:20px}
+.logo{font-family:var(--display);font-weight:800;font-size:22px;text-decoration:none}
+.menu{display:flex;flex-wrap:wrap;gap:8px 24px;font-weight:700;font-size:15px}
+.menu a{color:var(--ink);text-decoration:none}.menu a:hover{color:var(--magenta)}
+
+/* hero */
+.hero{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:48px;padding-bottom:72px}
+.hero-txt{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.hero h1{margin:0;font-weight:800;font-size:clamp(56px,8vw,112px);line-height:.92;color:var(--magenta);letter-spacing:-.02em}
+.hero p.lead{margin:0;font-size:21px;line-height:1.5;max-width:34ch;color:var(--ink-2)}
+.hero-img{flex:1 1 340px;min-width:0;position:relative}
+.hero-img .marco{background:var(--ambar);border-radius:32px;padding:18px;transform:rotate(2deg)}
+.hero-img img{display:block;width:100%;height:420px;object-fit:cover;object-position:50% 21%;border-radius:20px}
+.sello{position:absolute;left:-16px;bottom:-24px;background:var(--turquesa);color:#fff;border-radius:20px;padding:16px 22px;transform:rotate(-3deg)}
+.sello b{display:block;font-family:var(--display);font-weight:800;font-size:28px}
+.sello span{font-size:14px;font-weight:600}
+@media (max-width:600px){.hero-img img{height:300px}.sello{left:8px}}
+
+/* datos */
+.datos{background:var(--ink);color:var(--paper);padding:56px 0}
+.datos .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px}
+.num{font-family:var(--display);font-weight:800;font-size:56px}
+.datos b{display:block;font-size:18px}
+.datos small{font-size:15px;opacity:.8}
+
+/* tarjetas */
+.card{background:#fff;border-radius:24px;padding:32px;border:2px solid}
+.card .big{font-family:var(--display);font-weight:800;font-size:40px}
+.card h3{margin:8px 0;font-size:22px}
+.card p,.atr p{margin:0;font-size:17px;line-height:1.55;color:var(--ink-2)}
+.atr{color:#fff;border-radius:24px;padding:36px;min-height:260px;display:flex;flex-direction:column;justify-content:flex-end;gap:10px}
+.atr h3{margin:0;font-size:30px}
+.atr p{color:#fff}
+
+/* gastronomia */
+.comida{background:#FFE3B8;border-radius:32px;padding:48px;display:flex;flex-wrap:wrap;gap:40px}
+.comida h3{margin:0 0 10px;font-size:20px}
+.comida p{margin:0;font-size:17px;line-height:1.6;color:var(--ink-2)}
+@media (max-width:600px){.comida{padding:32px 24px}}
+
+/* mapa */
+.mapa{background:#fff;padding:96px 0}
+.mapa-head{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;justify-content:space-between;margin-bottom:32px}
+.mapa-img{display:block;border-radius:28px;overflow:hidden;border:3px solid var(--ink)}
+.mapa-img img{display:block;width:100%;height:auto}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chips span{padding:8px 16px;border-radius:999px;background:var(--paper);font-weight:700;font-size:14px}
+
+footer{background:var(--magenta);color:var(--paper);padding:56px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 24px;justify-content:space-between;align-items:center}
+footer .bye{font-family:var(--display);font-weight:800;font-size:clamp(28px,4vw,36px)}
+footer small{display:block;width:100%;font-size:13px;opacity:.85}
+section[id]{scroll-margin-top:16px}
+</style>
+</head>
+<body>
+
+<div class="picado" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+<nav class="wrap" aria-label="Principal">
+  <a href="#inicio" class="logo">San Marcos</a>
+  <div class="menu">
+    <a href="#cultura">Cultura</a>
+    <a href="#atractivos">Atractivos</a>
+    <a href="#comida">Gastronomía</a>
+    <a href="#mapa">Mapa</a>
+    <a href="#infografia">Infografía</a>
+  </div>
+</nav>
+
+<main>
+<header id="inicio" class="wrap hero">
+  <div class="hero-txt">
+    <p class="kicker" style="color:var(--turquesa)">Aguascalientes, México · Desde 1828</p>
+    <h1>Feria de<br>San Marcos</h1>
+    <p class="lead">La feria más grande de México: casi un mes de música, tradición, toros, ganadería y sabor, con entrada gratuita al recinto.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:14px">
+      <a href="#mapa" class="btn btn-solid">Ver el mapa</a>
+      <a href="#infografia" class="btn btn-line">Infografía completa</a>
+    </div>
+  </div>
+  <div class="hero-img">
+    <div class="marco"><img src="img/infografia.jpeg" alt="Ilustración de la Feria de San Marcos: kiosco, rueda de la fortuna y fuegos artificiales"></div>
+    <div class="sello"><b>Abril – Mayo</b><span>~24 días de fiesta</span></div>
+  </div>
+</header>
+
+<section class="datos" aria-label="Datos de interés">
+  <div class="wrap">
+    <div><div class="num" style="color:var(--ambar)">90+</div><b>hectáreas de feria</b><small>44 ha en Isla San Marcos</small></div>
+    <div><div class="num" style="color:#FF6FA0">8–9 M</div><b>de visitas</b><small>y más de 1,500 eventos culturales</small></div>
+    <div><div class="num" style="color:#5CD3C8">24</div><b>días aproximadamente</b><small>entrada gratuita al recinto</small></div>
+    <div><div class="num" style="color:#FFB27A">27 m</div><b>de reloj mecánico</b><small>el más grande de Latinoamérica</small></div>
+  </div>
+</section>
+
+<section id="cultura" class="wrap" style="padding-top:96px;padding-bottom:48px">
+  <p class="kicker" style="color:var(--azul)">Información cultural</p>
+  <h2 class="h2">Casi dos siglos de tradición</h2>
+  <div class="grid3">
+    <article class="card" style="border-color:var(--azul)"><div class="big" style="color:var(--azul)">1828</div><h3>Origen</h3><p>Inició como feria agrícola y ganadera en noviembre; hoy se celebra en abril en honor a San Marcos, el 25 de abril.</p></article>
+    <article class="card" style="border-color:var(--morado)"><div class="big" style="color:var(--morado)">Arte</div><h3>Arte y premios</h3><p>Premio Bellas Artes de Poesía Aguascalientes, Encuentro Nacional de Arte Joven, el Ferial de danza y teatro, Coronación de la Reina (desde 1920) y Las Mañanitas.</p></article>
+    <article class="card" style="border-color:var(--turquesa)"><div class="big" style="color:var(--turquesa)">Jardín</div><h3>Jardín de San Marcos</h3><p>El corazón histórico: paseo tradicional y punto de encuentro emblemático de toda la celebración.</p></article>
+  </div>
+</section>
+
+<section id="atractivos" class="wrap" style="padding-top:48px;padding-bottom:48px">
+  <p class="kicker" style="color:var(--naranja)">Atractivos principales</p>
+  <h2 class="h2">Lo que no te puedes perder</h2>
+  <div class="grid3">
+    <article class="atr" style="background:var(--rosa)">
+      <svg aria-hidden="true" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      <h3>Música</h3><p>Conciertos gratuitos en el Foro de las Estrellas y shows en el Palenque.</p>
+    </article>
+    <article class="atr" style="background:var(--naranja)">
+      <svg aria-hidden="true" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M4 20V10a8 4 0 0 1 16 0v10"/><path d="M8 20v-6M12 20v-6M16 20v-6"/></svg>
+      <h3>Serial Taurino</h3><p>En la Plaza Monumental, con capacidad para más de 15,000 personas.</p>
+    </article>
+    <article class="atr" style="background:var(--turquesa)">
+      <svg aria-hidden="true" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="11" r="7"/><path d="M12 4v14M5 11h14M7 6l10 10M17 6L7 16"/><path d="M9 22l3-4 3 4"/></svg>
+      <h3>Isla San Marcos</h3><p>Exposición Ganadera líder en Latinoamérica, juegos mecánicos y gastronomía.</p>
+    </article>
+  </div>
+</section>
+
+<section id="comida" class="wrap" style="padding-top:48px;padding-bottom:96px">
+  <div class="comida">
+    <div style="flex:1 1 280px;min-width:0">
+      <p class="kicker" style="color:#8A4B00">Gastronomía típica</p>
+      <h2 class="h2" style="margin:0">Ven con hambre</h2>
+    </div>
+    <div style="flex:2 1 420px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px">
+      <div><h3>Platillos emblemáticos</h3><p>Pollo San Marcos, birria estilo Aguascalientes, tortas de lechón y chile Aguascalientes con salsa de guayaba.</p></div>
+      <div><h3>Antojitos y postres</h3><p>Chaskas (elote preparado), gorditas rellenas, flautas en vaso y postres de guayaba.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="mapa" class="mapa">
+  <div class="wrap">
+    <div class="mapa-head">
+      <div>
+        <p class="kicker" style="color:var(--turquesa)">Mapa del recinto</p>
+        <h2 class="h2" style="margin:0">Ubica cada actividad</h2>
+      </div>
+      <p style="margin:0;max-width:44ch;font-size:17px;line-height:1.55;color:var(--ink-2)">21 actividades numeradas: escenario principal, go karts, teatro, mini granja, juegos mecánicos gratis, inflables, venta de comida y más. Toca el mapa para verlo en grande.</p>
+    </div>
+    <a class="mapa-img" href="img/mapa.jpeg" target="_blank" rel="noopener"><img src="img/mapa.jpeg" alt="Mapa del recinto con actividades e instalaciones numeradas" loading="lazy"></a>
+    <div class="chips">
+      <span>1 · Escenario principal</span><span>8 · Obras de teatro</span><span>9 · Mini granja</span>
+      <span>15 · Juegos mecánicos gratis</span><span>20 · Inflables familiares</span><span>21 · Venta de comida</span>
+    </div>
+  </div>
+</section>
+
+<section id="infografia" class="wrap" style="padding-top:96px;padding-bottom:96px;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+  <div style="flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:20px">
+    <p class="kicker" style="color:var(--morado);margin:0">Infografía</p>
+    <h2 class="h2" style="margin:0">Toda la feria en una imagen</h2>
+    <p style="margin:0;font-size:18px;line-height:1.55;color:var(--ink-2)">Cultura, atractivos, gastronomía y datos de interés. Descárgala y compártela.</p>
+    <a href="img/infografia.jpeg" download="infografia-feria-san-marcos.jpeg" class="btn" style="align-self:flex-start;background:var(--morado);color:#fff">Descargar infografía</a>
+  </div>
+  <div style="flex:1 1 380px;min-width:0;display:flex;justify-content:center">
+    <img src="img/infografia.jpeg" alt="Infografía de la Feria Nacional de San Marcos con información cultural, atractivos, gastronomía y datos de interés" loading="lazy" style="display:block;width:100%;max-width:520px;height:auto;border-radius:20px;box-shadow:0 24px 60px rgba(42,22,48,.18)">
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="bye">¡Nos vemos en San Marcos!</div>
+    <div style="font-size:16px;font-weight:600">Aguascalientes, México · Abril – Mayo · Entrada libre</div>
+    <small>Proyecto escolar · Sitio no oficial con fines educativos.</small>
+  </div>
+</footer>
+
+</body>
+</html>
